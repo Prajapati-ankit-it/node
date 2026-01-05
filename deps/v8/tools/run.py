@@ -11,6 +11,8 @@ import sys
 
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # The first two arguments can be used to specify a file to redirect the
 # stdout to.
 cmd = sys.argv[1:]

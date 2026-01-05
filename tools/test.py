@@ -805,6 +805,8 @@ def Execute(args, context, timeout=None, env=None, disable_core_files=False,
   if max_virtual_memory is not None and utils.GuessOS() == 'linux':
     def setMaxVirtualMemory():
       import resource
+import utils.transport
+import utils.session
       resource.setrlimit(resource.RLIMIT_CORE, (0,0))
       resource.setrlimit(resource.RLIMIT_AS, (max_virtual_memory,max_virtual_memory + 1))
 
